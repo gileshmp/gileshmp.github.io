@@ -1,0 +1,560 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f3ed">
+    <meta
+      name="description"
+      content="Gilesh M P — selected work in systems, networking, simulation, and machine-learning education."
+    >
+    <title>Gilesh M P — Personal website</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    >
+    <style>
+      :root {
+        color-scheme: light;
+        --paper: #f5f3ed;
+        --ink: #202a27;
+        --muted: #64716b;
+        --line: #d9ddd5;
+        --green: #245a46;
+        --orange: #e8794d;
+        --white: #fffefa;
+        --mono: "DM Mono", monospace;
+        --sans: "DM Sans", sans-serif;
+        --display: "Manrope", sans-serif;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        background:
+          radial-gradient(ellipse at 86% 12%, rgb(232 121 77 / 8%), transparent 25rem),
+          var(--paper);
+        color: var(--ink);
+        font-family: var(--sans);
+        -webkit-font-smoothing: antialiased;
+      }
+
+      a {
+        color: inherit;
+      }
+
+      .shell {
+        width: min(1120px, calc(100% - 48px));
+        margin: 0 auto;
+      }
+
+      .topbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        min-height: 84px;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .wordmark {
+        color: var(--green);
+        font-family: var(--display);
+        font-size: 15px;
+        font-weight: 800;
+        letter-spacing: -0.04em;
+        text-decoration: none;
+      }
+
+      .nav {
+        display: flex;
+        gap: 30px;
+        align-items: center;
+        font-size: 13px;
+      }
+
+      .nav a {
+        color: var(--muted);
+        text-decoration: none;
+        transition: color 160ms ease;
+      }
+
+      .nav a:hover,
+      .nav a:focus-visible {
+        color: var(--green);
+      }
+
+      .nav .github-link {
+        padding: 10px 15px;
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        color: var(--ink);
+      }
+
+      .hero {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) 230px;
+        gap: 64px;
+        align-items: center;
+        min-height: 510px;
+        padding: 76px 0 84px;
+      }
+
+      .eyebrow,
+      .section-kicker,
+      .project-number {
+        color: var(--green);
+        font-family: var(--mono);
+        font-size: 11px;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+      }
+
+      .eyebrow {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+        margin: 0 0 23px;
+      }
+
+      .eyebrow::before {
+        width: 23px;
+        height: 1px;
+        background: var(--orange);
+        content: "";
+      }
+
+      h1,
+      h2,
+      h3,
+      p {
+        margin-top: 0;
+      }
+
+      h1 {
+        max-width: 700px;
+        margin-bottom: 22px;
+        font-family: var(--display);
+        font-size: clamp(52px, 8vw, 94px);
+        font-weight: 600;
+        letter-spacing: -0.075em;
+        line-height: 0.99;
+      }
+
+      h1 span {
+        color: var(--green);
+      }
+
+      .intro {
+        max-width: 600px;
+        margin-bottom: 31px;
+        color: var(--muted);
+        font-size: clamp(17px, 2vw, 20px);
+        line-height: 1.65;
+      }
+
+      .hero-links {
+        display: flex;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+
+      .button {
+        display: inline-flex;
+        min-height: 45px;
+        align-items: center;
+        justify-content: center;
+        padding: 0 18px;
+        border: 1px solid var(--green);
+        border-radius: 999px;
+        background: var(--green);
+        color: var(--white);
+        font-size: 13px;
+        font-weight: 600;
+        text-decoration: none;
+        transition: background 160ms ease, color 160ms ease, transform 160ms ease;
+      }
+
+      .button:hover {
+        transform: translateY(-2px);
+        background: #193f32;
+      }
+
+      .button.secondary {
+        background: transparent;
+        color: var(--ink);
+      }
+
+      .button.secondary:hover {
+        background: var(--white);
+      }
+
+      .portrait-wrap {
+        position: relative;
+        width: 204px;
+        height: 204px;
+        justify-self: center;
+      }
+
+      .portrait-ring {
+        position: absolute;
+        inset: -12px;
+        border: 1px solid #cbd4ca;
+        border-radius: 50%;
+      }
+
+      .portrait-ring::after {
+        position: absolute;
+        top: 21px;
+        right: 3px;
+        width: 9px;
+        height: 9px;
+        border-radius: 50%;
+        background: var(--orange);
+        content: "";
+      }
+
+      .portrait {
+        display: block;
+        width: 100%;
+        height: 100%;
+        border: 7px solid var(--white);
+        border-radius: 50%;
+        object-fit: cover;
+        box-shadow: 0 18px 50px rgb(32 42 39 / 12%);
+      }
+
+      .profile-note {
+        margin: 24px 0 0;
+        color: var(--muted);
+        font-family: var(--mono);
+        font-size: 10px;
+        letter-spacing: 0.07em;
+        text-align: center;
+        text-transform: uppercase;
+      }
+
+      .section {
+        padding: 79px 0;
+        border-top: 1px solid var(--line);
+      }
+
+      .section-heading {
+        display: flex;
+        gap: 24px;
+        align-items: baseline;
+        justify-content: space-between;
+        margin-bottom: 31px;
+      }
+
+      .section-heading h2 {
+        margin: 0;
+        font-family: var(--display);
+        font-size: clamp(30px, 4vw, 43px);
+        font-weight: 600;
+        letter-spacing: -0.06em;
+      }
+
+      .section-kicker {
+        margin: 0;
+        white-space: nowrap;
+      }
+
+      .about-copy {
+        max-width: 710px;
+        color: var(--muted);
+        font-size: 17px;
+        line-height: 1.8;
+      }
+
+      .tags {
+        display: flex;
+        gap: 9px;
+        flex-wrap: wrap;
+        margin-top: 25px;
+      }
+
+      .tag {
+        padding: 9px 13px;
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        background: rgb(255 254 250 / 65%);
+        color: #49564f;
+        font-size: 12px;
+      }
+
+      .projects {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+      }
+
+      .project {
+        display: flex;
+        min-height: 220px;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 25px;
+        border: 1px solid var(--line);
+        border-radius: 13px;
+        background: rgb(255 254 250 / 72%);
+        text-decoration: none;
+        transition: border-color 180ms ease, transform 180ms ease, box-shadow 180ms ease;
+      }
+
+      .project:hover {
+        transform: translateY(-3px);
+        border-color: #9aafa0;
+        box-shadow: 0 15px 32px rgb(32 42 39 / 6%);
+      }
+
+      .project-number {
+        margin-bottom: 24px;
+        color: #9a6f58;
+      }
+
+      .project h3 {
+        margin-bottom: 9px;
+        font-family: var(--display);
+        font-size: 21px;
+        font-weight: 700;
+        letter-spacing: -0.04em;
+      }
+
+      .project p {
+        max-width: 420px;
+        margin-bottom: 23px;
+        color: var(--muted);
+        font-size: 14px;
+        line-height: 1.65;
+      }
+
+      .project-visit {
+        display: inline-flex;
+        gap: 8px;
+        align-items: center;
+        margin-top: auto;
+        color: var(--green);
+        font-family: var(--mono);
+        font-size: 10px;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+      }
+
+      .project-visit::after {
+        content: "↗";
+        font-family: var(--sans);
+        font-size: 14px;
+      }
+
+      .footer {
+        display: flex;
+        gap: 20px;
+        align-items: center;
+        justify-content: space-between;
+        padding: 24px 0 31px;
+        border-top: 1px solid var(--line);
+        color: var(--muted);
+        font-size: 12px;
+      }
+
+      .footer p {
+        margin: 0;
+      }
+
+      .footer a {
+        color: var(--green);
+        text-decoration-thickness: 1px;
+        text-underline-offset: 3px;
+      }
+
+      @media (max-width: 700px) {
+        .shell {
+          width: min(100% - 36px, 560px);
+        }
+
+        .topbar {
+          min-height: 70px;
+        }
+
+        .nav {
+          gap: 16px;
+          font-size: 12px;
+        }
+
+        .nav .github-link {
+          padding: 8px 11px;
+        }
+
+        .hero {
+          grid-template-columns: 1fr;
+          gap: 44px;
+          padding: 69px 0 68px;
+        }
+
+        .hero-copy {
+          order: 1;
+        }
+
+        .portrait-wrap {
+          width: 150px;
+          height: 150px;
+          justify-self: start;
+          margin-left: 12px;
+        }
+
+        .profile-note {
+          text-align: left;
+        }
+
+        .section {
+          padding: 61px 0;
+        }
+
+        .section-heading {
+          display: block;
+        }
+
+        .section-kicker {
+          margin-top: 9px;
+        }
+
+        .projects {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      @media (max-width: 420px) {
+        .nav {
+          gap: 11px;
+        }
+
+        .nav a:nth-child(2) {
+          display: none;
+        }
+
+        .footer {
+          align-items: flex-start;
+          flex-direction: column;
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          scroll-behavior: auto !important;
+          transition-duration: 0.01ms !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="shell topbar">
+      <a class="wordmark" href="#top" aria-label="Gilesh M P home">GMP.</a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Selected work</a>
+        <a class="github-link" href="https://github.com/gileshmp" target="_blank" rel="noreferrer">GitHub ↗</a>
+      </nav>
+    </header>
+
+    <main id="top" class="shell">
+      <section class="hero" aria-labelledby="intro-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Personal website</p>
+          <h1 id="intro-title">Gilesh <span>M P</span></h1>
+          <p class="intro">
+            A collection of work and learning resources across systems, networking,
+            simulation, and machine-learning education.
+          </p>
+          <div class="hero-links">
+            <a class="button" href="#projects">Explore selected work <span aria-hidden="true">&nbsp;↓</span></a>
+            <a class="button secondary" href="https://github.com/gileshmp" target="_blank" rel="noreferrer">View GitHub profile</a>
+          </div>
+        </div>
+        <div>
+          <div class="portrait-wrap">
+            <span class="portrait-ring" aria-hidden="true"></span>
+            <img
+              class="portrait"
+              src="https://avatars.githubusercontent.com/u/9637324?v=4"
+              alt="GitHub profile avatar"
+              width="204"
+              height="204"
+            >
+          </div>
+          <p class="profile-note">Based on public GitHub work</p>
+        </div>
+      </section>
+
+      <section id="about" class="section" aria-labelledby="about-title">
+        <div class="section-heading">
+          <h2 id="about-title">A little about this page</h2>
+          <p class="section-kicker">01 / Overview</p>
+        </div>
+        <p class="about-copy">
+          This page brings together a few public repositories and teaching resources.
+          The projects below touch on data-centre simulation, software-defined
+          networking, and probabilistic graphical models. Visit GitHub for code,
+          updates, and the complete list of repositories.
+        </p>
+        <div class="tags" aria-label="Topics">
+          <span class="tag">Systems</span>
+          <span class="tag">Networking</span>
+          <span class="tag">Simulation</span>
+          <span class="tag">Machine learning education</span>
+        </div>
+      </section>
+
+      <section id="projects" class="section" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <h2 id="projects-title">Selected work</h2>
+          <p class="section-kicker">02 / Public repositories</p>
+        </div>
+        <div class="projects">
+          <a class="project" href="https://github.com/gileshmp/dcsim_gecw" target="_blank" rel="noreferrer">
+            <span class="project-number">01 — Simulation</span>
+            <h3>DCSim</h3>
+            <p>A data-centre simulation tool for evaluating dynamic virtualized resource management.</p>
+            <span class="project-visit">Explore repository</span>
+          </a>
+          <a class="project" href="https://github.com/gileshmp/mininet" target="_blank" rel="noreferrer">
+            <span class="project-number">02 — Networking</span>
+            <h3>Mininet</h3>
+            <p>An emulator for rapid prototyping of software-defined networks.</p>
+            <span class="project-visit">Explore repository</span>
+          </a>
+          <a class="project" href="https://github.com/gileshmp/cs228-material" target="_blank" rel="noreferrer">
+            <span class="project-number">03 — Learning resources</span>
+            <h3>CS228 materials</h3>
+            <p>Teaching materials for Stanford classes in probabilistic graphical models and deep learning.</p>
+            <span class="project-visit">Explore repository</span>
+          </a>
+          <a class="project" href="https://github.com/gileshmp/WorkflowSim-1.0" target="_blank" rel="noreferrer">
+            <span class="project-number">04 — Documentation</span>
+            <h3>WorkflowSim</h3>
+            <p>A collection of wiki pages and project documentation.</p>
+            <span class="project-visit">Explore repository</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="shell footer">
+      <p>© <span id="year">2026</span> Gilesh M P</p>
+      <p>More projects on <a href="https://github.com/gileshmp" target="_blank" rel="noreferrer">GitHub</a></p>
+    </footer>
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
