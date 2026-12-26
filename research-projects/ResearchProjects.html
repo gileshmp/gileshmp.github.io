@@ -222,7 +222,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           Systems, Virtualized Networks &amp; Civic AI
         </h1>
         <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
-          Peer-reviewed publications in IEEE, ACM, and Wiley journals alongside sponsored engineering projects deployed with Kerala PWD, Kerala Police, NABARD, and CERD.
+          Peer-reviewed journal articles and international conference proceedings in IEEE, ACM, and Wiley venues alongside sponsored engineering projects deployed with Kerala PWD, Kerala Police, NABARD, and CERD.
         </p>
       </div>
 
@@ -353,6 +353,397 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
             Authors: Gilesh M P, Sanjay Satheesh, S. D. Madhu Kumar, and Lillykutty Jacob
           </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Conference Publications -->
+    <section id="conference-publications" aria-labelledby="conference-publications-heading" class="flex flex-col gap-gutter-lg">
+      <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <h2 id="conference-publications-heading" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">
+            Conference Publications
+          </h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            Showing <span id="conf-count" class="tabular-nums font-title">14</span> peer-reviewed conference papers, posters, and working group reports.
+          </p>
+        </div>
+
+        <!-- Conference Filter Chips -->
+        <div class="flex flex-wrap items-center gap-gutter-xs" role="group" aria-label="Filter conference publications by domain">
+          <!-- COMPONENT: chip-action -->
+          <button type="button" data-conf-filter="all" aria-pressed="true" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" class="conf-filter-btn inline-flex items-center rounded-full bg-light-primary text-light-on-primary px-gutter-md py-gutter-xs font-label text-label-sm transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-sm">All (14)</span>
+          </button>
+          <button type="button" data-conf-filter="cloud" aria-pressed="false" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" class="conf-filter-btn inline-flex items-center rounded-full bg-light-secondary-container text-light-on-secondary-container px-gutter-md py-gutter-xs font-label text-label-sm transition-colors duration-state-change ease-state-change hover:bg-light-surface-variant">
+            <span data-design-text-token="label-sm">Cloud &amp; Virtualization (9)</span>
+          </button>
+          <button type="button" data-conf-filter="systems" aria-pressed="false" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" class="conf-filter-btn inline-flex items-center rounded-full bg-light-secondary-container text-light-on-secondary-container px-gutter-md py-gutter-xs font-label text-label-sm transition-colors duration-state-change ease-state-change hover:bg-light-surface-variant">
+            <span data-design-text-token="label-sm">Systems &amp; Networks (3)</span>
+          </button>
+          <button type="button" data-conf-filter="education" aria-pressed="false" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" class="conf-filter-btn inline-flex items-center rounded-full bg-light-secondary-container text-light-on-secondary-container px-gutter-md py-gutter-xs font-label text-label-sm transition-colors duration-state-change ease-state-change hover:bg-light-surface-variant">
+            <span data-design-text-token="label-sm">CS Education (2)</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="conf-list" class="flex flex-col gap-gutter-md">
+        <!-- Conference 1 -->
+        <article data-conf-topic="education" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="conf-item rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+          <header class="flex flex-wrap items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-tertiary tabular-nums">
+              ACM ITiCSE WORKING GROUP REPORTS · 2026
+            </span>
+            <span data-design-text-token="label-sm" class="rounded-full bg-light-secondary-container text-light-on-secondary-container px-gutter-md py-gutter-xs font-label text-label-sm">
+              CS Education
+            </span>
+          </header>
+          <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface text-balance">
+            Lost in Semantics: A Human-GenAI Process for Creating a Global Computing Education Terminology Resource
+          </h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            Authors: Amruth N Kumar, Michael J Oudshoorn, Mohammed Seyam, Mor Friebroon-Yesharim, Rukiye Altin, Leonard Peter Binamungu, Karen Bradshaw, Carlos Cabrera, Nils Dyck, Malayam Parambath Gilesh, Paul He, Andreea Molnar, and Liviana Tudor
+          </p>
+          <footer class="pt-gutter-xs flex flex-wrap items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">
+              2026 Working Group Reports on Innovation and Technology in Computer Science Education · ISBN: 979-8-4007-3034-4, ACM
+            </span>
+            <a href="https://dl.acm.org/doi/proceedings/10.1145/3848037" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-primary hover:underline shrink-0">
+              <span>ACM Digital Library</span>
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">open_in_new</span>
+            </a>
+          </footer>
+        </article>
+
+        <!-- Conference 2 -->
+        <article data-conf-topic="cloud" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="conf-item rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+          <header class="flex flex-wrap items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-tertiary tabular-nums">
+              IEEE REGION 10 CONFERENCE (TENCON 2026) · OCT 2026
+            </span>
+            <span data-design-text-token="label-sm" class="rounded-full bg-light-secondary-container text-light-on-secondary-container px-gutter-md py-gutter-xs font-label text-label-sm">
+              Cloud &amp; Virtualization
+            </span>
+          </header>
+          <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface text-balance">
+            VM Migration Prediction using Markov Chain Models
+          </h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            Authors: T Shahana, Vishnu Sanal T, M P Gilesh, and T Bindima
+          </p>
+          <footer class="pt-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">
+              Bali, Indonesia
+            </span>
+          </footer>
+        </article>
+
+        <!-- Conference 3 -->
+        <article data-conf-topic="cloud" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="conf-item rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+          <header class="flex flex-wrap items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-tertiary tabular-nums">
+              IEEE INDISCON 2026 · SEP 2026
+            </span>
+            <span data-design-text-token="label-sm" class="rounded-full bg-light-secondary-container text-light-on-secondary-container px-gutter-md py-gutter-xs font-label text-label-sm">
+              Cloud &amp; Virtualization
+            </span>
+          </header>
+          <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface text-balance">
+            Learning-Based Placement and Migration: A Comparative Evaluation Across CloudSim, DCSim, and iFogSim
+          </h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            Authors: T Shahana, Vishnu Sanal T, M P Gilesh, and T Bindima
+          </p>
+          <footer class="pt-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">
+              Jaipur, India
+            </span>
+          </footer>
+        </article>
+
+        <!-- Conference 4 -->
+        <article data-conf-topic="education" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="conf-item rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+          <header class="flex flex-wrap items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-tertiary tabular-nums">
+              ACM ITiCSE 2026 · JUL 2026
+            </span>
+            <span data-design-text-token="label-sm" class="rounded-full bg-light-secondary-container text-light-on-secondary-container px-gutter-md py-gutter-xs font-label text-label-sm">
+              CS Education
+            </span>
+          </header>
+          <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface text-balance">
+            The Process of Collaboratively Creating a Global Computing Education Terminology Resource with GenAI-in-the-Loop
+          </h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            Authors: Amruth N Kumar, Michael J Oudshoorn, Mohammed Seyam, Mor Friebroon-Yesharim, Rukiye Altin, Leonard Peter Binamungu, Karen Bradshaw, Carlos Cabrera, Nils Dyck, Malayam Parambath Gilesh, Paul He, Andreea Molnar, Jonathan Mwaura, and Liviana Tudor
+          </p>
+          <footer class="pt-gutter-xs flex flex-wrap items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">
+              The 31st ACM Conference on Innovation and Technology in Computer Science Education · Pages 737–738 · Madrid, Spain
+            </span>
+            <a href="https://dl.acm.org/doi/10.1145/3803401.3812050" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-primary hover:underline shrink-0">
+              <span>ACM Digital Library</span>
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">open_in_new</span>
+            </a>
+          </footer>
+        </article>
+
+        <!-- Conference 5 -->
+        <article data-conf-topic="cloud" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="conf-item rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+          <header class="flex flex-wrap items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary tabular-nums">
+              IEEE CIC 2018 · OCT 2018
+            </span>
+            <span data-design-text-token="label-sm" class="rounded-full bg-light-secondary-container text-light-on-secondary-container px-gutter-md py-gutter-xs font-label text-label-sm">
+              Cloud &amp; Virtualization
+            </span>
+          </header>
+          <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface text-balance">
+            Parallel Schedule of Live Migrations for Virtual Machine Placements
+          </h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            Authors: Gilesh M P, Sanjay Satheesh, Athul Chandran, S. D. Madhu Kumar, and Lillykutty Jacob
+          </p>
+          <footer class="pt-gutter-xs flex flex-wrap items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">
+              The 4th IEEE International Conference on Collaboration and Internet Computing · Philadelphia, PA, USA
+            </span>
+            <a href="https://ieeexplore.ieee.org/document/8537818" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-primary hover:underline shrink-0">
+              <span>IEEE Xplore</span>
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">open_in_new</span>
+            </a>
+          </footer>
+        </article>
+
+        <!-- Conference 6 -->
+        <article data-conf-topic="cloud" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="conf-item rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+          <header class="flex flex-wrap items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary tabular-nums">
+              IEEE TENSYMP 2018 · JUL 4–6, 2018
+            </span>
+            <span data-design-text-token="label-sm" class="rounded-full bg-light-secondary-container text-light-on-secondary-container px-gutter-md py-gutter-xs font-label text-label-sm">
+              Cloud &amp; Virtualization
+            </span>
+          </header>
+          <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface text-balance">
+            On the Necessity of Right Optimizations for Live Migration of Virtual Machines
+          </h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            Authors: Gilesh M P, Subham Jain, S. D. Madhu Kumar, and Lillykutty Jacob
+          </p>
+          <footer class="pt-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">
+              The IEEE Region 10 Symposium · Sydney, Australia
+            </span>
+          </footer>
+        </article>
+
+        <!-- Conference 7 -->
+        <article data-conf-topic="cloud" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="conf-item rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+          <header class="flex flex-wrap items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary tabular-nums">
+              33RD ACM SAC 2018 · APR 2018
+            </span>
+            <span data-design-text-token="label-sm" class="rounded-full bg-light-secondary-container text-light-on-secondary-container px-gutter-md py-gutter-xs font-label text-label-sm">
+              Cloud &amp; Virtualization
+            </span>
+          </header>
+          <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface text-balance">
+            Bounding the Cost of Virtual Machine Migrations for Resource Allocation in Cloud Data Centers
+          </h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            Authors: Gilesh M P, S. D. Madhu Kumar, and Lillykutty Jacob
+          </p>
+          <footer class="pt-gutter-xs flex flex-wrap items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">
+              33rd ACM Symposium on Applied Computing · Pau, France
+            </span>
+            <a href="https://dl.acm.org/doi/10.1145/3167132.3167153" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-primary hover:underline shrink-0">
+              <span>ACM Digital Library</span>
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">open_in_new</span>
+            </a>
+          </footer>
+        </article>
+
+        <!-- Conference 8 -->
+        <article data-conf-topic="cloud" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="conf-item rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+          <header class="flex flex-wrap items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary tabular-nums">
+              33RD ACM SAC 2018 · STUDENT RESEARCH ABSTRACT
+            </span>
+            <span data-design-text-token="label-sm" class="rounded-full bg-light-secondary-container text-light-on-secondary-container px-gutter-md py-gutter-xs font-label text-label-sm">
+              Cloud &amp; Virtualization
+            </span>
+          </header>
+          <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface text-balance">
+            Curtailing the Cost of Virtual Machine Migrations in Cloud Data Centers (SRA)
+          </h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            Author: Gilesh M P
+          </p>
+          <footer class="pt-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">
+              33rd ACM Symposium on Applied Computing · Pau, France
+            </span>
+          </footer>
+        </article>
+
+        <!-- Conference 9 -->
+        <article data-conf-topic="cloud" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="conf-item rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+          <header class="flex flex-wrap items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary tabular-nums">
+              ACM SIGOPS APSys 2017 · POSTER
+            </span>
+            <span data-design-text-token="label-sm" class="rounded-full bg-light-secondary-container text-light-on-secondary-container px-gutter-md py-gutter-xs font-label text-label-sm">
+              Cloud &amp; Virtualization
+            </span>
+          </header>
+          <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface text-balance">
+            Opportunistic Virtual Machine Migration for Resource Management in Virtualized Data Centers (Poster)
+          </h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            Authors: Gilesh M P, S. D. Madhu Kumar, Lillykutty Jacob, and Umesh Bellur
+          </p>
+          <footer class="pt-gutter-xs flex flex-wrap items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">
+              ACM SIGOPS Asia-Pacific Workshop on Systems · Bombay, India
+            </span>
+            <a href="https://goo.gl/U5ULRv" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-primary hover:underline shrink-0">
+              <span>View Poster Link</span>
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">open_in_new</span>
+            </a>
+          </footer>
+        </article>
+
+        <!-- Conference 10 -->
+        <article data-conf-topic="cloud" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="conf-item rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+          <header class="flex flex-wrap items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary tabular-nums">
+              IEEE ICDCS 2017 · POSTER
+            </span>
+            <span data-design-text-token="label-sm" class="rounded-full bg-light-secondary-container text-light-on-secondary-container px-gutter-md py-gutter-xs font-label text-label-sm">
+              Cloud &amp; Virtualization
+            </span>
+          </header>
+          <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface text-balance">
+            Towards a Complete Virtual Data Center Embedding Algorithm Using Hybrid Strategy (Poster)
+          </h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            Authors: Gilesh M P, S. D. Madhu Kumar, Lillykutty Jacob, and Umesh Bellur
+          </p>
+          <footer class="pt-gutter-xs flex flex-wrap items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">
+              IEEE International Conference on Distributed Computing Systems · Atlanta, USA
+            </span>
+            <a href="https://ieeexplore.ieee.org/document/7980255/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-primary hover:underline shrink-0">
+              <span>IEEE Xplore</span>
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">open_in_new</span>
+            </a>
+          </footer>
+        </article>
+
+        <!-- Conference 11 -->
+        <article data-conf-topic="cloud" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="conf-item rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+          <header class="flex flex-wrap items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary tabular-nums">
+              ACM SAC 2017 · 2017
+            </span>
+            <span data-design-text-token="label-sm" class="rounded-full bg-light-secondary-container text-light-on-secondary-container px-gutter-md py-gutter-xs font-label text-label-sm">
+              Cloud &amp; Virtualization
+            </span>
+          </header>
+          <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface text-balance">
+            HyViDE: A Framework for Virtual Data Center Network Embedding
+          </h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            Authors: Gilesh M P, S. D. Madhu Kumar, and Lillykutty Jacob
+          </p>
+          <footer class="pt-gutter-xs flex flex-wrap items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">
+              ACM Symposium on Applied Computing · Marrakech, Morocco
+            </span>
+            <a href="https://dl.acm.org/citation.cfm?id=3019629&amp;CFID=761704945&amp;CFTOKEN=43176683" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-primary hover:underline shrink-0">
+              <span>ACM Digital Library</span>
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">open_in_new</span>
+            </a>
+          </footer>
+        </article>
+
+        <!-- Conference 12 -->
+        <article data-conf-topic="systems" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="conf-item rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+          <header class="flex flex-wrap items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary tabular-nums">
+              ICIS 2016 · 2016
+            </span>
+            <span data-design-text-token="label-sm" class="rounded-full bg-light-secondary-container text-light-on-secondary-container px-gutter-md py-gutter-xs font-label text-label-sm">
+              Systems &amp; Networks
+            </span>
+          </header>
+          <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface text-balance">
+            Performance Evaluation and Assessment of FlowVisor
+          </h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            Authors: Gilesh M P, Sachin T Sany, Shiven Shashidher, and S. D. Madhu Kumar
+          </p>
+          <footer class="pt-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">
+              International Conference on Information Science · Kochi, India
+            </span>
+          </footer>
+        </article>
+
+        <!-- Conference 13 -->
+        <article data-conf-topic="systems" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="conf-item rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+          <header class="flex flex-wrap items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary tabular-nums">
+              ISMS 2014 · 2014
+            </span>
+            <span data-design-text-token="label-sm" class="rounded-full bg-light-secondary-container text-light-on-secondary-container px-gutter-md py-gutter-xs font-label text-label-sm">
+              Systems &amp; Networks
+            </span>
+          </header>
+          <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface text-balance">
+            On the Fairness of Linux O(1) Scheduler
+          </h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            Authors: Gilesh M P, Jyothish Jose, Sujisha Odavanpurath, and Bindima Thayyil
+          </p>
+          <footer class="pt-gutter-xs flex flex-wrap items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">
+              Proceedings of International Conference on Intelligent Simulation and Modeling Systems · Langkawi, Malaysia
+            </span>
+            <a href="https://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=7280991" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-primary hover:underline shrink-0">
+              <span>IEEE Xplore</span>
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">open_in_new</span>
+            </a>
+          </footer>
+        </article>
+
+        <!-- Conference 14 -->
+        <article data-conf-topic="systems" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="conf-item rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+          <header class="flex flex-wrap items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary tabular-nums">
+              IEEE WAINA 2011 · 2011
+            </span>
+            <span data-design-text-token="label-sm" class="rounded-full bg-light-secondary-container text-light-on-secondary-container px-gutter-md py-gutter-xs font-label text-label-sm">
+              Systems &amp; Networks
+            </span>
+          </header>
+          <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface text-balance">
+            An Adaptive Reliable Transport Protocol Based on Automatic reSend reQuest (ASQ) Technique for Wireless Sensor Networks
+          </h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            Authors: Gilesh M P and R. C. Hansdah (IISc Bangalore)
+          </p>
+          <footer class="pt-gutter-xs flex flex-wrap items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">
+              Proceedings of WAINA 2011 · Singapore
+            </span>
+            <a href="https://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=5763511" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-primary hover:underline shrink-0">
+              <span>IEEE Xplore</span>
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">open_in_new</span>
+            </a>
+          </footer>
         </article>
       </div>
     </section>
@@ -492,42 +883,47 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         });
       }
 
-      var filterBtns = document.querySelectorAll('.pub-filter-btn');
-      var pubItems = document.querySelectorAll('.pub-item');
-      var pubCount = document.getElementById('pub-count');
+      function setupFilter(btnSelector, itemSelector, countId, filterAttr, topicAttr) {
+        var btns = document.querySelectorAll(btnSelector);
+        var items = document.querySelectorAll(itemSelector);
+        var countEl = document.getElementById(countId);
 
-      filterBtns.forEach(function (btn) {
-        btn.addEventListener('click', function () {
-          var filter = btn.getAttribute('data-filter');
-          var visible = 0;
+        btns.forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var filter = btn.getAttribute(filterAttr);
+            var visible = 0;
 
-          filterBtns.forEach(function (other) {
-            var isSelected = other === btn;
-            other.setAttribute('aria-pressed', isSelected ? 'true' : 'false');
-            if (isSelected) {
-              other.classList.remove('bg-light-secondary-container', 'text-light-on-secondary-container', 'hover:bg-light-surface-variant');
-              other.classList.add('bg-light-primary', 'text-light-on-primary');
-            } else {
-              other.classList.remove('bg-light-primary', 'text-light-on-primary');
-              other.classList.add('bg-light-secondary-container', 'text-light-on-secondary-container', 'hover:bg-light-surface-variant');
+            btns.forEach(function (other) {
+              var isSelected = other === btn;
+              other.setAttribute('aria-pressed', isSelected ? 'true' : 'false');
+              if (isSelected) {
+                other.classList.remove('bg-light-secondary-container', 'text-light-on-secondary-container', 'hover:bg-light-surface-variant');
+                other.classList.add('bg-light-primary', 'text-light-on-primary');
+              } else {
+                other.classList.remove('bg-light-primary', 'text-light-on-primary');
+                other.classList.add('bg-light-secondary-container', 'text-light-on-secondary-container', 'hover:bg-light-surface-variant');
+              }
+            });
+
+            items.forEach(function (item) {
+              var topic = item.getAttribute(topicAttr);
+              if (filter === 'all' || topic === filter) {
+                item.removeAttribute('hidden');
+                visible++;
+              } else {
+                item.setAttribute('hidden', '');
+              }
+            });
+
+            if (countEl) {
+              countEl.textContent = String(visible);
             }
           });
-
-          pubItems.forEach(function (item) {
-            var topic = item.getAttribute('data-topic');
-            if (filter === 'all' || topic === filter) {
-              item.removeAttribute('hidden');
-              visible++;
-            } else {
-              item.setAttribute('hidden', '');
-            }
-          });
-
-          if (pubCount) {
-            pubCount.textContent = String(visible);
-          }
         });
-      });
+      }
+
+      setupFilter('.pub-filter-btn', '.pub-item', 'pub-count', 'data-filter', 'data-topic');
+      setupFilter('.conf-filter-btn', '.conf-item', 'conf-count', 'data-conf-filter', 'data-conf-topic');
     })();
   </script>
 
